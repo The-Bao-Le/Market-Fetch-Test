@@ -4,299 +4,299 @@
     "asset_name":"S&P 500 proxy",
     "asset_group":"Index proxy",
     "sequence_in_5d_window":1,
-    "date":"2026-12-14",
-    "close":697.43,
-    "run_timestamp_utc":"2026-12-19T00:31:29.806154+00:00",
-    "run_timestamp_et":"2026-12-18T19:31:29.806154-05:00"
-  },
-  {
-    "ticker":"SPY",
-    "asset_name":"S&P 500 proxy",
-    "asset_group":"Index proxy",
-    "sequence_in_5d_window":2,
-    "date":"2026-12-15",
-    "close":688.57,
-    "run_timestamp_utc":"2026-12-19T00:31:29.806154+00:00",
-    "run_timestamp_et":"2026-12-18T19:31:29.806154-05:00"
-  },
-  {
-    "ticker":"SPY",
-    "asset_name":"S&P 500 proxy",
-    "asset_group":"Index proxy",
-    "sequence_in_5d_window":3,
-    "date":"2026-12-16",
-    "close":696.15,
-    "run_timestamp_utc":"2026-12-19T00:31:29.806154+00:00",
-    "run_timestamp_et":"2026-12-18T19:31:29.806154-05:00"
-  },
-  {
-    "ticker":"SPY",
-    "asset_name":"S&P 500 proxy",
-    "asset_group":"Index proxy",
-    "sequence_in_5d_window":4,
-    "date":"2026-12-17",
-    "close":719.14,
-    "run_timestamp_utc":"2026-12-19T00:31:29.806154+00:00",
-    "run_timestamp_et":"2026-12-18T19:31:29.806154-05:00"
-  },
-  {
-    "ticker":"SPY",
-    "asset_name":"S&P 500 proxy",
-    "asset_group":"Index proxy",
-    "sequence_in_5d_window":5,
     "date":"2026-12-18",
     "close":727.39,
-    "run_timestamp_utc":"2026-12-19T00:31:29.806154+00:00",
-    "run_timestamp_et":"2026-12-18T19:31:29.806154-05:00"
+    "run_timestamp_utc":"2026-12-26T01:12:56.347417+00:00",
+    "run_timestamp_et":"2026-12-25T20:12:56.347417-05:00"
+  },
+  {
+    "ticker":"SPY",
+    "asset_name":"S&P 500 proxy",
+    "asset_group":"Index proxy",
+    "sequence_in_5d_window":2,
+    "date":"2026-12-21",
+    "close":731.48,
+    "run_timestamp_utc":"2026-12-26T01:12:56.347417+00:00",
+    "run_timestamp_et":"2026-12-25T20:12:56.347417-05:00"
+  },
+  {
+    "ticker":"SPY",
+    "asset_name":"S&P 500 proxy",
+    "asset_group":"Index proxy",
+    "sequence_in_5d_window":3,
+    "date":"2026-12-22",
+    "close":728.7,
+    "run_timestamp_utc":"2026-12-26T01:12:56.347417+00:00",
+    "run_timestamp_et":"2026-12-25T20:12:56.347417-05:00"
+  },
+  {
+    "ticker":"SPY",
+    "asset_name":"S&P 500 proxy",
+    "asset_group":"Index proxy",
+    "sequence_in_5d_window":4,
+    "date":"2026-12-23",
+    "close":734.44,
+    "run_timestamp_utc":"2026-12-26T01:12:56.347417+00:00",
+    "run_timestamp_et":"2026-12-25T20:12:56.347417-05:00"
+  },
+  {
+    "ticker":"SPY",
+    "asset_name":"S&P 500 proxy",
+    "asset_group":"Index proxy",
+    "sequence_in_5d_window":5,
+    "date":"2026-12-24",
+    "close":740.23,
+    "run_timestamp_utc":"2026-12-26T01:12:56.347417+00:00",
+    "run_timestamp_et":"2026-12-25T20:12:56.347417-05:00"
   },
   {
     "ticker":"QQQ",
     "asset_name":"Nasdaq 100 proxy",
     "asset_group":"Index proxy",
     "sequence_in_5d_window":1,
-    "date":"2026-12-14",
-    "close":631.8,
-    "run_timestamp_utc":"2026-12-19T00:31:29.806154+00:00",
-    "run_timestamp_et":"2026-12-18T19:31:29.806154-05:00"
-  },
-  {
-    "ticker":"QQQ",
-    "asset_name":"Nasdaq 100 proxy",
-    "asset_group":"Index proxy",
-    "sequence_in_5d_window":2,
-    "date":"2026-12-15",
-    "close":626.53,
-    "run_timestamp_utc":"2026-12-19T00:31:29.806154+00:00",
-    "run_timestamp_et":"2026-12-18T19:31:29.806154-05:00"
-  },
-  {
-    "ticker":"QQQ",
-    "asset_name":"Nasdaq 100 proxy",
-    "asset_group":"Index proxy",
-    "sequence_in_5d_window":3,
-    "date":"2026-12-16",
-    "close":638.94,
-    "run_timestamp_utc":"2026-12-19T00:31:29.806154+00:00",
-    "run_timestamp_et":"2026-12-18T19:31:29.806154-05:00"
-  },
-  {
-    "ticker":"QQQ",
-    "asset_name":"Nasdaq 100 proxy",
-    "asset_group":"Index proxy",
-    "sequence_in_5d_window":4,
-    "date":"2026-12-17",
-    "close":667.39,
-    "run_timestamp_utc":"2026-12-19T00:31:29.806154+00:00",
-    "run_timestamp_et":"2026-12-18T19:31:29.806154-05:00"
-  },
-  {
-    "ticker":"QQQ",
-    "asset_name":"Nasdaq 100 proxy",
-    "asset_group":"Index proxy",
-    "sequence_in_5d_window":5,
     "date":"2026-12-18",
-    "close":677.9,
-    "run_timestamp_utc":"2026-12-19T00:31:29.806154+00:00",
-    "run_timestamp_et":"2026-12-18T19:31:29.806154-05:00"
+    "close":676.72,
+    "run_timestamp_utc":"2026-12-26T01:12:56.347417+00:00",
+    "run_timestamp_et":"2026-12-25T20:12:56.347417-05:00"
+  },
+  {
+    "ticker":"QQQ",
+    "asset_name":"Nasdaq 100 proxy",
+    "asset_group":"Index proxy",
+    "sequence_in_5d_window":2,
+    "date":"2026-12-21",
+    "close":677.99,
+    "run_timestamp_utc":"2026-12-26T01:12:56.347417+00:00",
+    "run_timestamp_et":"2026-12-25T20:12:56.347417-05:00"
+  },
+  {
+    "ticker":"QQQ",
+    "asset_name":"Nasdaq 100 proxy",
+    "asset_group":"Index proxy",
+    "sequence_in_5d_window":3,
+    "date":"2026-12-22",
+    "close":669.19,
+    "run_timestamp_utc":"2026-12-26T01:12:56.347417+00:00",
+    "run_timestamp_et":"2026-12-25T20:12:56.347417-05:00"
+  },
+  {
+    "ticker":"QQQ",
+    "asset_name":"Nasdaq 100 proxy",
+    "asset_group":"Index proxy",
+    "sequence_in_5d_window":4,
+    "date":"2026-12-23",
+    "close":677.26,
+    "run_timestamp_utc":"2026-12-26T01:12:56.347417+00:00",
+    "run_timestamp_et":"2026-12-25T20:12:56.347417-05:00"
+  },
+  {
+    "ticker":"QQQ",
+    "asset_name":"Nasdaq 100 proxy",
+    "asset_group":"Index proxy",
+    "sequence_in_5d_window":5,
+    "date":"2026-12-24",
+    "close":680.84,
+    "run_timestamp_utc":"2026-12-26T01:12:56.347417+00:00",
+    "run_timestamp_et":"2026-12-25T20:12:56.347417-05:00"
   },
   {
     "ticker":"IWM",
     "asset_name":"Russell 2000 proxy",
     "asset_group":"Index proxy",
     "sequence_in_5d_window":1,
-    "date":"2026-12-14",
-    "close":259.87,
-    "run_timestamp_utc":"2026-12-19T00:31:29.806154+00:00",
-    "run_timestamp_et":"2026-12-18T19:31:29.806154-05:00"
-  },
-  {
-    "ticker":"IWM",
-    "asset_name":"Russell 2000 proxy",
-    "asset_group":"Index proxy",
-    "sequence_in_5d_window":2,
-    "date":"2026-12-15",
-    "close":256.57,
-    "run_timestamp_utc":"2026-12-19T00:31:29.806154+00:00",
-    "run_timestamp_et":"2026-12-18T19:31:29.806154-05:00"
-  },
-  {
-    "ticker":"IWM",
-    "asset_name":"Russell 2000 proxy",
-    "asset_group":"Index proxy",
-    "sequence_in_5d_window":3,
-    "date":"2026-12-16",
-    "close":258.54,
-    "run_timestamp_utc":"2026-12-19T00:31:29.806154+00:00",
-    "run_timestamp_et":"2026-12-18T19:31:29.806154-05:00"
-  },
-  {
-    "ticker":"IWM",
-    "asset_name":"Russell 2000 proxy",
-    "asset_group":"Index proxy",
-    "sequence_in_5d_window":4,
-    "date":"2026-12-17",
-    "close":264.92,
-    "run_timestamp_utc":"2026-12-19T00:31:29.806154+00:00",
-    "run_timestamp_et":"2026-12-18T19:31:29.806154-05:00"
-  },
-  {
-    "ticker":"IWM",
-    "asset_name":"Russell 2000 proxy",
-    "asset_group":"Index proxy",
-    "sequence_in_5d_window":5,
     "date":"2026-12-18",
     "close":266.81,
-    "run_timestamp_utc":"2026-12-19T00:31:29.806154+00:00",
-    "run_timestamp_et":"2026-12-18T19:31:29.806154-05:00"
+    "run_timestamp_utc":"2026-12-26T01:12:56.347417+00:00",
+    "run_timestamp_et":"2026-12-25T20:12:56.347417-05:00"
+  },
+  {
+    "ticker":"IWM",
+    "asset_name":"Russell 2000 proxy",
+    "asset_group":"Index proxy",
+    "sequence_in_5d_window":2,
+    "date":"2026-12-21",
+    "close":267.59,
+    "run_timestamp_utc":"2026-12-26T01:12:56.347417+00:00",
+    "run_timestamp_et":"2026-12-25T20:12:56.347417-05:00"
+  },
+  {
+    "ticker":"IWM",
+    "asset_name":"Russell 2000 proxy",
+    "asset_group":"Index proxy",
+    "sequence_in_5d_window":3,
+    "date":"2026-12-22",
+    "close":265.58,
+    "run_timestamp_utc":"2026-12-26T01:12:56.347417+00:00",
+    "run_timestamp_et":"2026-12-25T20:12:56.347417-05:00"
+  },
+  {
+    "ticker":"IWM",
+    "asset_name":"Russell 2000 proxy",
+    "asset_group":"Index proxy",
+    "sequence_in_5d_window":4,
+    "date":"2026-12-23",
+    "close":266.77,
+    "run_timestamp_utc":"2026-12-26T01:12:56.347417+00:00",
+    "run_timestamp_et":"2026-12-25T20:12:56.347417-05:00"
+  },
+  {
+    "ticker":"IWM",
+    "asset_name":"Russell 2000 proxy",
+    "asset_group":"Index proxy",
+    "sequence_in_5d_window":5,
+    "date":"2026-12-24",
+    "close":268.07,
+    "run_timestamp_utc":"2026-12-26T01:12:56.347417+00:00",
+    "run_timestamp_et":"2026-12-25T20:12:56.347417-05:00"
   },
   {
     "ticker":"XLK",
     "asset_name":"Technology sector proxy",
     "asset_group":"Sector proxy",
     "sequence_in_5d_window":1,
-    "date":"2026-12-14",
-    "close":153.19,
-    "run_timestamp_utc":"2026-12-19T00:31:29.806154+00:00",
-    "run_timestamp_et":"2026-12-18T19:31:29.806154-05:00"
+    "date":"2026-12-18",
+    "close":168.01,
+    "run_timestamp_utc":"2026-12-26T01:12:56.347417+00:00",
+    "run_timestamp_et":"2026-12-25T20:12:56.347417-05:00"
   },
   {
     "ticker":"XLK",
     "asset_name":"Technology sector proxy",
     "asset_group":"Sector proxy",
     "sequence_in_5d_window":2,
-    "date":"2026-12-15",
-    "close":152.0,
-    "run_timestamp_utc":"2026-12-19T00:31:29.806154+00:00",
-    "run_timestamp_et":"2026-12-18T19:31:29.806154-05:00"
+    "date":"2026-12-21",
+    "close":168.59,
+    "run_timestamp_utc":"2026-12-26T01:12:56.347417+00:00",
+    "run_timestamp_et":"2026-12-25T20:12:56.347417-05:00"
   },
   {
     "ticker":"XLK",
     "asset_name":"Technology sector proxy",
     "asset_group":"Sector proxy",
     "sequence_in_5d_window":3,
-    "date":"2026-12-16",
-    "close":156.54,
-    "run_timestamp_utc":"2026-12-19T00:31:29.806154+00:00",
-    "run_timestamp_et":"2026-12-18T19:31:29.806154-05:00"
+    "date":"2026-12-22",
+    "close":164.74,
+    "run_timestamp_utc":"2026-12-26T01:12:56.347417+00:00",
+    "run_timestamp_et":"2026-12-25T20:12:56.347417-05:00"
   },
   {
     "ticker":"XLK",
     "asset_name":"Technology sector proxy",
     "asset_group":"Sector proxy",
     "sequence_in_5d_window":4,
-    "date":"2026-12-17",
-    "close":165.48,
-    "run_timestamp_utc":"2026-12-19T00:31:29.806154+00:00",
-    "run_timestamp_et":"2026-12-18T19:31:29.806154-05:00"
+    "date":"2026-12-23",
+    "close":166.81,
+    "run_timestamp_utc":"2026-12-26T01:12:56.347417+00:00",
+    "run_timestamp_et":"2026-12-25T20:12:56.347417-05:00"
   },
   {
     "ticker":"XLK",
     "asset_name":"Technology sector proxy",
     "asset_group":"Sector proxy",
     "sequence_in_5d_window":5,
-    "date":"2026-12-18",
-    "close":168.27,
-    "run_timestamp_utc":"2026-12-19T00:31:29.806154+00:00",
-    "run_timestamp_et":"2026-12-18T19:31:29.806154-05:00"
+    "date":"2026-12-24",
+    "close":167.56,
+    "run_timestamp_utc":"2026-12-26T01:12:56.347417+00:00",
+    "run_timestamp_et":"2026-12-25T20:12:56.347417-05:00"
   },
   {
     "ticker":"XLF",
     "asset_name":"Financials sector proxy",
     "asset_group":"Sector proxy",
     "sequence_in_5d_window":1,
-    "date":"2026-12-14",
-    "close":53.66,
-    "run_timestamp_utc":"2026-12-19T00:31:29.806154+00:00",
-    "run_timestamp_et":"2026-12-18T19:31:29.806154-05:00"
+    "date":"2026-12-18",
+    "close":54.7,
+    "run_timestamp_utc":"2026-12-26T01:12:56.347417+00:00",
+    "run_timestamp_et":"2026-12-25T20:12:56.347417-05:00"
   },
   {
     "ticker":"XLF",
     "asset_name":"Financials sector proxy",
     "asset_group":"Sector proxy",
     "sequence_in_5d_window":2,
-    "date":"2026-12-15",
-    "close":52.81,
-    "run_timestamp_utc":"2026-12-19T00:31:29.806154+00:00",
-    "run_timestamp_et":"2026-12-18T19:31:29.806154-05:00"
+    "date":"2026-12-21",
+    "close":54.95,
+    "run_timestamp_utc":"2026-12-26T01:12:56.347417+00:00",
+    "run_timestamp_et":"2026-12-25T20:12:56.347417-05:00"
   },
   {
     "ticker":"XLF",
     "asset_name":"Financials sector proxy",
     "asset_group":"Sector proxy",
     "sequence_in_5d_window":3,
-    "date":"2026-12-16",
-    "close":53.17,
-    "run_timestamp_utc":"2026-12-19T00:31:29.806154+00:00",
-    "run_timestamp_et":"2026-12-18T19:31:29.806154-05:00"
+    "date":"2026-12-22",
+    "close":55.25,
+    "run_timestamp_utc":"2026-12-26T01:12:56.347417+00:00",
+    "run_timestamp_et":"2026-12-25T20:12:56.347417-05:00"
   },
   {
     "ticker":"XLF",
     "asset_name":"Financials sector proxy",
     "asset_group":"Sector proxy",
     "sequence_in_5d_window":4,
-    "date":"2026-12-17",
-    "close":54.25,
-    "run_timestamp_utc":"2026-12-19T00:31:29.806154+00:00",
-    "run_timestamp_et":"2026-12-18T19:31:29.806154-05:00"
+    "date":"2026-12-23",
+    "close":55.52,
+    "run_timestamp_utc":"2026-12-26T01:12:56.347417+00:00",
+    "run_timestamp_et":"2026-12-25T20:12:56.347417-05:00"
   },
   {
     "ticker":"XLF",
     "asset_name":"Financials sector proxy",
     "asset_group":"Sector proxy",
     "sequence_in_5d_window":5,
-    "date":"2026-12-18",
-    "close":54.91,
-    "run_timestamp_utc":"2026-12-19T00:31:29.806154+00:00",
-    "run_timestamp_et":"2026-12-18T19:31:29.806154-05:00"
+    "date":"2026-12-24",
+    "close":56.1,
+    "run_timestamp_utc":"2026-12-26T01:12:56.347417+00:00",
+    "run_timestamp_et":"2026-12-25T20:12:56.347417-05:00"
   },
   {
     "ticker":"XLE",
     "asset_name":"Energy sector proxy",
     "asset_group":"Sector proxy",
     "sequence_in_5d_window":1,
-    "date":"2026-12-14",
-    "close":58.28,
-    "run_timestamp_utc":"2026-12-19T00:31:29.806154+00:00",
-    "run_timestamp_et":"2026-12-18T19:31:29.806154-05:00"
+    "date":"2026-12-18",
+    "close":59.65,
+    "run_timestamp_utc":"2026-12-26T01:12:56.347417+00:00",
+    "run_timestamp_et":"2026-12-25T20:12:56.347417-05:00"
   },
   {
     "ticker":"XLE",
     "asset_name":"Energy sector proxy",
     "asset_group":"Sector proxy",
     "sequence_in_5d_window":2,
-    "date":"2026-12-15",
-    "close":56.96,
-    "run_timestamp_utc":"2026-12-19T00:31:29.806154+00:00",
-    "run_timestamp_et":"2026-12-18T19:31:29.806154-05:00"
+    "date":"2026-12-21",
+    "close":60.55,
+    "run_timestamp_utc":"2026-12-26T01:12:56.347417+00:00",
+    "run_timestamp_et":"2026-12-25T20:12:56.347417-05:00"
   },
   {
     "ticker":"XLE",
     "asset_name":"Energy sector proxy",
     "asset_group":"Sector proxy",
     "sequence_in_5d_window":3,
-    "date":"2026-12-16",
-    "close":57.19,
-    "run_timestamp_utc":"2026-12-19T00:31:29.806154+00:00",
-    "run_timestamp_et":"2026-12-18T19:31:29.806154-05:00"
+    "date":"2026-12-22",
+    "close":61.45,
+    "run_timestamp_utc":"2026-12-26T01:12:56.347417+00:00",
+    "run_timestamp_et":"2026-12-25T20:12:56.347417-05:00"
   },
   {
     "ticker":"XLE",
     "asset_name":"Energy sector proxy",
     "asset_group":"Sector proxy",
     "sequence_in_5d_window":4,
-    "date":"2026-12-17",
-    "close":58.69,
-    "run_timestamp_utc":"2026-12-19T00:31:29.806154+00:00",
-    "run_timestamp_et":"2026-12-18T19:31:29.806154-05:00"
+    "date":"2026-12-23",
+    "close":61.54,
+    "run_timestamp_utc":"2026-12-26T01:12:56.347417+00:00",
+    "run_timestamp_et":"2026-12-25T20:12:56.347417-05:00"
   },
   {
     "ticker":"XLE",
     "asset_name":"Energy sector proxy",
     "asset_group":"Sector proxy",
     "sequence_in_5d_window":5,
-    "date":"2026-12-18",
-    "close":60.05,
-    "run_timestamp_utc":"2026-12-19T00:31:29.806154+00:00",
-    "run_timestamp_et":"2026-12-18T19:31:29.806154-05:00"
+    "date":"2026-12-24",
+    "close":62.08,
+    "run_timestamp_utc":"2026-12-26T01:12:56.347417+00:00",
+    "run_timestamp_et":"2026-12-25T20:12:56.347417-05:00"
   }
 ]
